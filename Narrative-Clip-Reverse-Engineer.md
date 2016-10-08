@@ -1,4 +1,5 @@
 # Narrative Clip: Reverse Engineering Details
+This page is an attempt to bring together information on the Narrative Clip and Narrative Clip 2 cameras that were discontinued in September of 2016.
 
 ## JSON Data File Format: Clip 1
 * mag_data: Magnetometer Data
